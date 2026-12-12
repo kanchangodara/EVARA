@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Local databases
+evara.db
+*.sqlite3
+.env
+.env
+*.env*
+
+
